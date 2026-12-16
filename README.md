@@ -11,7 +11,7 @@
 
 <h3 align="center">Currently</h3>
 <p align="center">
-  Software Engineer Intern at <b>Partner Associates Int'l Co., Ltd.</b><br>
+  Associate Developer at <b>Partner Associates Int'l Co., Ltd.</b><br>
   Graduated from <b>Assumption University of Thailand</b>
 </p>
 
